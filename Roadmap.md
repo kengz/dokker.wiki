@@ -5,4 +5,4 @@
 
 ### Implemented
 
- * See features
+ * See [features](https://github.com/oceanhouse21/dokker#features)
